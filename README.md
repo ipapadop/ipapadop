@@ -28,7 +28,7 @@ I earned my Ph.D. from [Texas A&M University](https://www.tamu.edu/), researchin
 
 - **[leafwiki-mcp](https://github.com/ipapadop/leafwiki-mcp)** - An MCP server that lets agents use [LeafWiki](https://github.com/perstarkse/leafwiki) as persistent memory.
 
-- **[plugins](https://github.com/ipapadop/plugins)** - Persona agent plugin marketplace.
+- **[plugins](https://github.com/ipapadop/plugins)** - Personal agent plugin marketplace.
 
 ---
 
