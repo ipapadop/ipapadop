@@ -28,6 +28,8 @@ I earned my Ph.D. from [Texas A&M University](https://www.tamu.edu/), researchin
 
 - **[leafwiki-mcp](https://github.com/ipapadop/leafwiki-mcp)** - An MCP server that lets agents use [LeafWiki](https://github.com/perstarkse/leafwiki) as persistent memory.
 
+- **[skills](https://github.com/ipapadop/skills)** - My SKILLS.md for agentic work.
+
 ---
 
 ### 📬 Find me elsewhere
