@@ -30,6 +30,8 @@ I earned my Ph.D. from [Texas A&M University](https://www.tamu.edu/), researchin
 
 - **[plugins](https://github.com/ipapadop/plugins)** - Personal agent plugin marketplace.
 
+- **[Vauxhall](https://github.com/ipapadop/vauxhall)** - Agent desktop dashboard.
+
 ---
 
 ### 📬 Find me elsewhere
