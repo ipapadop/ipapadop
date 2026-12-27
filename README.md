@@ -32,6 +32,8 @@ I earned my Ph.D. from [Texas A&M University](https://www.tamu.edu/), researchin
 
 - **[Vauxhall](https://github.com/ipapadop/vauxhall)** - Agent desktop dashboard.
 
+- **[Diavlos](https://github.com/ipapadop/diavlos)** - Crash-safe Docker, tmux, and dtach sessions for coding agents and automation, locally or over SSH.
+
 ---
 
 ### 📬 Find me elsewhere
